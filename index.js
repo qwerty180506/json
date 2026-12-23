@@ -11,6 +11,10 @@ const PLAYLISTS = [
     path: "geostb.m3u",
     url: "https://premiumplugx.live/stb/playlist.php",
   },
+  {
+    path: "geohoster",
+    url: "https://premiumplugx.com/notimp/hot/hot.php?playlist=1"
+  },
 ];
 
 const USER_AGENT =
