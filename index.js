@@ -13,7 +13,7 @@ const PLAYLISTS = [
   },
   {
     path: "geohoster.m3u",
-    url: "https://premiumplugx.com/notimp/hot/hot.php?playlist=1"
+    url: "https://premiumplugx.com/notimp/hot/sutu.php?playlist=1"
   },
 ];
 
